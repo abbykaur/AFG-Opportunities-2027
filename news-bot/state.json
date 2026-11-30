@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/": "2026-10-31T08:04:47.744128+00:00",
-    "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3": "2026-10-31T08:04:49.604859+00:00",
-    "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/": "2026-10-31T08:04:50.846552+00:00",
-    "https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029/": "2026-10-31T08:04:52.153337+00:00",
-    "https://openai.com/index/helping-websites-express-ai-training-preferences": "2026-10-31T08:04:55.195364+00:00",
-    "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/": "2026-10-31T08:04:56.546047+00:00",
-    "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/": "2026-10-31T08:04:57.715946+00:00",
-    "https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers": "2026-10-31T08:04:59.250345+00:00",
     "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/": "2026-10-31T17:06:06.979450+00:00",
     "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code": "2026-10-31T17:06:08.351742+00:00",
     "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/": "2026-10-31T17:06:09.540214+00:00",
@@ -37,11 +29,88 @@
     "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": "2026-11-23T20:12:51.801789+00:00",
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": "2026-11-23T20:12:52.933963+00:00",
     "https://www.youtube.com/watch?v=gl2U4fGTr6g": "2026-11-23T20:12:56.575961+00:00",
-    "https://www.youtube.com/watch?v=zqzk43bSdDI": "2026-11-23T20:12:57.672872+00:00"
+    "https://www.youtube.com/watch?v=zqzk43bSdDI": "2026-11-23T20:12:57.672872+00:00",
+    "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/": "2026-11-30T08:17:26.865760+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": "2026-11-30T08:17:28.045182+00:00",
+    "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/": "2026-11-30T08:17:29.186060+00:00",
+    "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/": "2026-11-30T08:17:30.204836+00:00",
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-30T08:17:31.069862+00:00",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": "2026-11-30T08:17:32.119081+00:00",
+    "https://www.youtube.com/watch?v=5eON_8rgKzk": "2026-11-30T08:17:33.085710+00:00",
+    "https://www.youtube.com/watch?v=JDsFHmq9hlA": "2026-11-30T08:17:34.147134+00:00"
   },
-  "drafts": {},
-  "last_message_id": 1575024554085064838,
-  "drafted_week": "2026-W48",
+  "drafts": {
+    "1576874790713819148": {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "blurb": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "tag": "Startups & Funding",
+      "created": "2026-11-30T08:17:26.865760+00:00"
+    },
+    "1576874795746852877": {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "blurb": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "tag": "Policy & Safety",
+      "created": "2026-11-30T08:17:28.045182+00:00"
+    },
+    "1576874800130035837": {
+      "title": "AI is straining America’s open records systems",
+      "blurb": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in…",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "source": "MIT Technology Review",
+      "tag": "Policy & Safety",
+      "created": "2026-11-30T08:17:29.186060+00:00"
+    },
+    "1576874804361957437": {
+      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
+      "blurb": "Militaries have many reasons to target data centers and the cloud in wartime.",
+      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+      "source": "Ars Technica",
+      "tag": "Startups & Funding",
+      "created": "2026-11-30T08:17:30.204836+00:00"
+    },
+    "1576874808011128843": {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "blurb": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "created": "2026-11-30T08:17:31.069862+00:00"
+    },
+    "1576874812389724282": {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "blurb": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "tag": "Research",
+      "created": "2026-11-30T08:17:32.119081+00:00"
+    },
+    "1576874816512983107": {
+      "title": "Gemini 4 Neon is ridiculous...",
+      "blurb": "",
+      "url": "https://www.youtube.com/watch?v=5eON_8rgKzk",
+      "source": "Matthew Berman",
+      "tag": "Models & Releases",
+      "kind": "video",
+      "category": "News & analysis",
+      "created": "2026-11-30T08:17:33.085710+00:00"
+    },
+    "1576874820992499733": {
+      "title": "What we make of this moment, will make this moment.",
+      "blurb": "What we* make of this moment, will make this moment.",
+      "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
+      "source": "Anthropic",
+      "tag": null,
+      "kind": "video",
+      "category": "Official labs",
+      "created": "2026-11-30T08:17:34.147134+00:00"
+    }
+  },
+  "last_message_id": 1576005261997506642,
+  "drafted_week": "2026-W49",
   "roundup_week": "2026-W48",
   "history": [
     {
