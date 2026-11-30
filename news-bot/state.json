@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/": "2026-10-31T17:06:06.979450+00:00",
-    "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code": "2026-10-31T17:06:08.351742+00:00",
-    "https://www.technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context/": "2026-10-31T17:06:09.540214+00:00",
     "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/": "2026-11-02T15:48:36.808746+00:00",
     "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out": "2026-11-02T15:48:38.146926+00:00",
     "https://www.technologyreview.com/2026/11/02/1147702/stop-counting-tokens-start-counting-what-ships/": "2026-11-02T15:48:39.058372+00:00",
@@ -109,7 +106,7 @@
       "created": "2026-11-30T08:17:34.147134+00:00"
     }
   },
-  "last_message_id": 1576005261997506642,
+  "last_message_id": 1576874820992499733,
   "drafted_week": "2026-W49",
   "roundup_week": "2026-W48",
   "history": [
