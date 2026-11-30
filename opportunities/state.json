@@ -14,7 +14,8 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-11-23T15:22:03.392724+00:00"
+      "created": "2026-11-23T15:22:03.392724+00:00",
+      "carried": true
     },
     "1574444936437432484": {
       "name": "Global Technology Freshman Summer Analyst Program",
@@ -30,7 +31,8 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-11-23T15:22:04.484756+00:00"
+      "created": "2026-11-23T15:22:04.484756+00:00",
+      "carried": true
     },
     "1574444940006531185": {
       "name": "Anthropic Fellows Program - ML Systems & Performance",
@@ -46,7 +48,8 @@
       "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
       "via": "postings",
       "new": true,
-      "created": "2026-11-23T15:22:05.435292+00:00"
+      "created": "2026-11-23T15:22:05.435292+00:00",
+      "carried": true
     },
     "1574444944138051687": {
       "name": "Anthropic Fellows Program - AI Safety",
@@ -62,7 +65,40 @@
       "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
       "via": "postings",
       "new": true,
-      "created": "2026-11-23T15:22:06.435105+00:00"
+      "created": "2026-11-23T15:22:06.435105+00:00",
+      "carried": true
+    },
+    "1576994025532297338": {
+      "name": "Two Sigma Freshman Software Engineer Internship",
+      "url": "https://careers.twosigma.com/",
+      "type": "Underclassmen program",
+      "who": "Freshman",
+      "deadline_month": 12,
+      "women": null,
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-11-30T16:11:14.699173+00:00"
+    },
+    "1576994030414340287": {
+      "name": "DoorDash AI Research Fellowship Intern",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
+      "type": "Fellowship",
+      "who": "All students",
+      "deadline_month": null,
+      "women": null,
+      "source": "SimplifyJobs",
+      "status": "open",
+      "deadline": null,
+      "checked": "2026-11-30",
+      "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
+      "via": "postings",
+      "new": true,
+      "created": "2026-11-30T16:11:15.868309+00:00"
     }
   },
   "drafted": {
@@ -79,37 +115,39 @@
     "dropboxlaunch": "2026-11-23T15:22:03.392724+00:00",
     "globaltechnologyfreshmansummeranalystprogram": "2026-11-23T15:22:04.484756+00:00",
     "anthropicfellowsprogrammlsystemsperformance": "2026-11-23T15:22:05.435292+00:00",
-    "anthropicfellowsprogramaisafety": "2026-11-23T15:22:06.435105+00:00"
+    "anthropicfellowsprogramaisafety": "2026-11-23T15:22:06.435105+00:00",
+    "twosigmafreshmansoftwareengineerinternship": "2026-11-30T16:11:14.699173+00:00",
+    "doordashairesearchfellowshipintern": "2026-11-30T16:11:15.868309+00:00"
   },
   "last_message_id": 1574444984885584135,
-  "drafted_week": "2026-W48",
+  "drafted_week": "2026-W49",
   "board_message_id": 1566852791069179918,
-  "board_day": "2026-11-29",
+  "board_day": "2026-11-30",
   "checks": {
-    "1574444956725153793": {
+    "1576994035594301616": {
       "name": "Citadel Launch",
       "url": "https://www.citadel.com/careers/programs-and-events/",
-      "created": "2026-11-23T15:22:10.664468+00:00"
+      "created": "2026-11-30T16:11:19.384804+00:00"
     },
-    "1574444962441855101": {
+    "1576994045040005296": {
       "name": "City Early ID",
       "url": "http://careers.citi.com/Careers/index/#/universityprogram",
-      "created": "2026-11-23T15:22:12.204637+00:00"
+      "created": "2026-11-30T16:11:21.163678+00:00"
     },
-    "1574444968578256907": {
+    "1576994052887285934": {
       "name": "Google CS Research Mentorship Program",
       "url": "https://research.google/outreach/csrmp/",
-      "created": "2026-11-23T15:22:13.503252+00:00"
+      "created": "2026-11-30T16:11:23.149308+00:00"
     },
-    "1574444974169133068": {
+    "1576994060982296619": {
       "name": "SPARX Internship - ABK",
       "url": "https://careers.blizzard.com/global/en/earlycareers",
-      "created": "2026-11-23T15:22:16.078783+00:00"
+      "created": "2026-11-30T16:11:24.779756+00:00"
     },
-    "1574444984885584135": {
+    "1576994067819143260": {
       "name": "Blackstone Future Women Leaders",
       "url": "https://www.blackstone.com/careers/diversity-inclusion",
-      "created": "2026-11-23T15:22:17.520171+00:00"
+      "created": "2026-11-30T16:11:26.574759+00:00"
     }
   },
   "history": [
