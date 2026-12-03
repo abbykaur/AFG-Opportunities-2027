@@ -15,7 +15,7 @@
 
 **Contribute in 60 seconds:** [➕ Suggest a program](../../issues/new?template=suggest-program.yml) · [🔁 Report one that's open, closed, or wrong](../../issues/new?template=report-program.yml) · or post it in **#opportunities** on [Discord](https://discord.gg/6BBkjMJURt).
 
-**4 open now** · **21 for women** · 16 checked in the last 30 days · updated December 2026
+**4 open now** · **21 for women** · 3 checked in the last 30 days · updated December 2026
 
 ---
 
@@ -66,9 +66,9 @@ Programs made for women. Everything else on this board is open to women too.
 | Program | For | Type | Status | Deadline |
 |---|---|---|---|---|
 | [Rewriting the Code](https://rewritingthecode.org/) | 💗 Women-focused · All students | Mentorship | ✅ Open | — |
-| [SWE Scholarships (current undergraduates)](https://swe.org/scholarships-overview/) | 💗 Women-focused · Sophomore, Junior | Scholarship | ⏳ Not open yet | **Feb 1** |
-| [SWE Emerging First Year Scholarships](https://swe.org/scholarships-overview/#emerging-first-year) | 💗 Women-focused · Freshman | Scholarship | ⏳ Not open yet | **Mar 31** |
-| [BHW Women in STEM Scholarship](https://thebhwgroup.com/scholarship) | 💜 Women only · All students | Scholarship | ⏳ Not open yet | **Apr 30** |
+| [SWE Scholarships (current undergraduates)](https://swe.org/scholarships-overview/) | 💗 Women-focused · Sophomore, Junior | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Scholarships%20%28current%20undergraduates%29) | **Feb 1** |
+| [SWE Emerging First Year Scholarships](https://swe.org/scholarships-overview/#emerging-first-year) | 💗 Women-focused · Freshman | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Emerging%20First%20Year%20Scholarships) | **Mar 31** |
+| [BHW Women in STEM Scholarship](https://thebhwgroup.com/scholarship) | 💜 Women only · All students | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=BHW%20Women%20in%20STEM%20Scholarship) | **Apr 30** |
 | [Blackstone Future Women Leaders](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Leaders) | ~Dec |
 | [Blackstone Future Women Innovators Program](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · All students | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Innovators%20Program) | ~Jan |
 | [Jefferies Inspiring Women in Finance](https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/66-Inspiring-Women-for-Finance-Symposium/en-GB) | 💜 Women only · Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Jefferies%20Inspiring%20Women%20in%20Finance) | ~Jan |
@@ -221,9 +221,9 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 
 | Program | For | Status | Deadline | Checked |
 |---|---|---|---|---|
-| [SWE Scholarships (current undergraduates)](https://swe.org/scholarships-overview/) | 💗 Women-focused · Sophomore, Junior | ⏳ Not open yet | **Feb 1** | Nov 1 |
-| [SWE Emerging First Year Scholarships](https://swe.org/scholarships-overview/#emerging-first-year) | 💗 Women-focused · Freshman | ⏳ Not open yet | **Mar 31** | Nov 1 |
-| [BHW Women in STEM Scholarship](https://thebhwgroup.com/scholarship) | 💜 Women only · All students | ⏳ Not open yet | **Apr 30** | Nov 1 |
+| [SWE Scholarships (current undergraduates)](https://swe.org/scholarships-overview/) | 💗 Women-focused · Sophomore, Junior | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Scholarships%20%28current%20undergraduates%29) | **Feb 1** | Nov 1 |
+| [SWE Emerging First Year Scholarships](https://swe.org/scholarships-overview/#emerging-first-year) | 💗 Women-focused · Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Emerging%20First%20Year%20Scholarships) | **Mar 31** | Nov 1 |
+| [BHW Women in STEM Scholarship](https://thebhwgroup.com/scholarship) | 💜 Women only · All students | ❓ [Update](../../issues/new?template=report-program.yml&name=BHW%20Women%20in%20STEM%20Scholarship) | **Apr 30** | Nov 1 |
 | [Zonta Women in STEM Award](https://www.zonta.org/Web/Programs/Education/Zonta_Women_in_STEM_Award.aspx) | 💜 Women only · Sophomore, Junior | ❓ [Update](../../issues/new?template=report-program.yml&name=Zonta%20Women%20in%20STEM%20Award) | ~Feb | — |
 | [Palantir Future Scholarship](https://www.palantir.com/students/scholarship/future/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Palantir%20Future%20Scholarship) | ~Mar | — |
 | [Palantir Women in Tech Scholarship](https://www.palantir.com/students/scholarship/wit-north-america/) | 💜 Women only · All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Palantir%20Women%20in%20Tech%20Scholarship) | ~Mar | — |
