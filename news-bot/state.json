@@ -35,7 +35,8 @@
       "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
       "source": "TechCrunch",
       "tag": "Startups & Funding",
-      "created": "2026-11-30T08:17:26.865760+00:00"
+      "created": "2026-11-30T08:17:26.865760+00:00",
+      "carried": true
     },
     "1576874795746852877": {
       "title": "Jensen Huang scheduled to testify before Congress this week",
@@ -43,7 +44,8 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "source": "The Verge",
       "tag": "Policy & Safety",
-      "created": "2026-11-30T08:17:28.045182+00:00"
+      "created": "2026-11-30T08:17:28.045182+00:00",
+      "carried": true
     },
     "1576874800130035837": {
       "title": "AI is straining America’s open records systems",
@@ -51,7 +53,8 @@
       "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
       "source": "MIT Technology Review",
       "tag": "Policy & Safety",
-      "created": "2026-11-30T08:17:29.186060+00:00"
+      "created": "2026-11-30T08:17:29.186060+00:00",
+      "carried": true
     },
     "1576874804361957437": {
       "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
@@ -59,7 +62,8 @@
       "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
       "source": "Ars Technica",
       "tag": "Startups & Funding",
-      "created": "2026-11-30T08:17:30.204836+00:00"
+      "created": "2026-11-30T08:17:30.204836+00:00",
+      "carried": true
     },
     "1576874808011128843": {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -67,7 +71,8 @@
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "source": "OpenAI",
       "tag": "Models & Releases",
-      "created": "2026-11-30T08:17:31.069862+00:00"
+      "created": "2026-11-30T08:17:31.069862+00:00",
+      "carried": true
     },
     "1576874812389724282": {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
@@ -75,7 +80,8 @@
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "source": "Google DeepMind",
       "tag": "Research",
-      "created": "2026-11-30T08:17:32.119081+00:00"
+      "created": "2026-11-30T08:17:32.119081+00:00",
+      "carried": true
     },
     "1576874816512983107": {
       "title": "Gemini 4 Neon is ridiculous...",
@@ -85,7 +91,8 @@
       "tag": "Models & Releases",
       "kind": "video",
       "category": "News & analysis",
-      "created": "2026-11-30T08:17:33.085710+00:00"
+      "created": "2026-11-30T08:17:33.085710+00:00",
+      "carried": true
     },
     "1576874820992499733": {
       "title": "What we make of this moment, will make this moment.",
@@ -95,12 +102,13 @@
       "tag": null,
       "kind": "video",
       "category": "Official labs",
-      "created": "2026-11-30T08:17:34.147134+00:00"
+      "created": "2026-11-30T08:17:34.147134+00:00",
+      "carried": true
     }
   },
   "last_message_id": 1576874820992499733,
   "drafted_week": "2026-W49",
-  "roundup_week": "2026-W48",
+  "roundup_week": "2026-W49",
   "history": [
     {
       "week": "2026-W45",
