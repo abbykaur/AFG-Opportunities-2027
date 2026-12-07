@@ -1,73 +1,5 @@
 {
   "drafts": {
-    "1574444931714392126": {
-      "name": "Dropbox Launch",
-      "url": "https://www.dropbox.jobs/",
-      "type": "Underclassmen program",
-      "who": "All students",
-      "deadline_month": 12,
-      "women": null,
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-11-23T15:22:03.392724+00:00",
-      "carried": true
-    },
-    "1574444936437432484": {
-      "name": "Global Technology Freshman Summer Analyst Program",
-      "url": "https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html",
-      "type": "Underclassmen program",
-      "who": "Freshman",
-      "deadline_month": 12,
-      "women": null,
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-11-23T15:22:04.484756+00:00",
-      "carried": true
-    },
-    "1574444940006531185": {
-      "name": "Anthropic Fellows Program - ML Systems & Performance",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
-      "type": "Fellowship",
-      "who": "All students",
-      "deadline_month": null,
-      "women": null,
-      "source": "SimplifyJobs",
-      "status": "open",
-      "deadline": null,
-      "checked": "2026-11-23",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
-      "via": "postings",
-      "new": true,
-      "created": "2026-11-23T15:22:05.435292+00:00",
-      "carried": true
-    },
-    "1574444944138051687": {
-      "name": "Anthropic Fellows Program - AI Safety",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
-      "type": "Fellowship",
-      "who": "All students",
-      "deadline_month": null,
-      "women": null,
-      "source": "SimplifyJobs",
-      "status": "open",
-      "deadline": null,
-      "checked": "2026-11-23",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
-      "via": "postings",
-      "new": true,
-      "created": "2026-11-23T15:22:06.435105+00:00",
-      "carried": true
-    },
     "1576994025532297338": {
       "name": "Two Sigma Freshman Software Engineer Internship",
       "url": "https://careers.twosigma.com/",
@@ -82,7 +14,8 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-11-30T16:11:14.699173+00:00"
+      "created": "2026-11-30T16:11:14.699173+00:00",
+      "carried": true
     },
     "1576994030414340287": {
       "name": "DoorDash AI Research Fellowship Intern",
@@ -98,7 +31,72 @@
       "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
       "via": "postings",
       "new": true,
-      "created": "2026-11-30T16:11:15.868309+00:00"
+      "created": "2026-11-30T16:11:15.868309+00:00",
+      "carried": true
+    },
+    "1579532031724093574": {
+      "name": "BlackRock CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
+      "type": "Underclassmen program",
+      "who": "Sophomore",
+      "deadline_month": null,
+      "women": null,
+      "source": "SimplifyJobs",
+      "status": "open",
+      "deadline": null,
+      "checked": "2026-12-07",
+      "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
+      "via": "postings",
+      "new": true,
+      "created": "2026-12-07T16:16:22.420108+00:00"
+    },
+    "1579532037163974781": {
+      "name": "Blackstone Future Women Leaders",
+      "url": "https://www.blackstone.com/careers/diversity-inclusion",
+      "type": "Insight / exploratory",
+      "who": "Sophomore",
+      "deadline_month": 12,
+      "women": "only",
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-12-07T16:16:23.848808+00:00"
+    },
+    "1579532042524303504": {
+      "name": "Brown + Google exploreCSR",
+      "url": "http://explorecsr.cs.brown.edu/?fbclid=IwAR0wxlRlNNpk7vKRy0-fYEs7qFQ3Ogp0GCCiIbVhJW1M24ZH4UnIsLVkyag",
+      "type": "Research program",
+      "who": "All students",
+      "deadline_month": 12,
+      "women": null,
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-12-07T16:16:25.087356+00:00"
+    },
+    "1579532048022896681": {
+      "name": "D.E. Shaw Research Undergraduate Fellowship",
+      "url": "https://www.deshawresearch.com/stemfellowship/",
+      "type": "Research program",
+      "who": "Freshman, Sophomore",
+      "deadline_month": 12,
+      "women": null,
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-12-07T16:16:26.375852+00:00"
     }
   },
   "drafted": {
@@ -117,37 +115,41 @@
     "anthropicfellowsprogrammlsystemsperformance": "2026-11-23T15:22:05.435292+00:00",
     "anthropicfellowsprogramaisafety": "2026-11-23T15:22:06.435105+00:00",
     "twosigmafreshmansoftwareengineerinternship": "2026-11-30T16:11:14.699173+00:00",
-    "doordashairesearchfellowshipintern": "2026-11-30T16:11:15.868309+00:00"
+    "doordashairesearchfellowshipintern": "2026-11-30T16:11:15.868309+00:00",
+    "blackrockcunysophomoreinterntechnologydataanalyticsmodeling": "2026-12-07T16:16:22.420108+00:00",
+    "blackstonefuturewomenleaders": "2026-12-07T16:16:23.848808+00:00",
+    "browngoogleexplorecsr": "2026-12-07T16:16:25.087356+00:00",
+    "deshawresearchundergraduatefellowship": "2026-12-07T16:16:26.375852+00:00"
   },
   "last_message_id": 1576994067819143260,
-  "drafted_week": "2026-W49",
+  "drafted_week": "2026-W50",
   "board_message_id": 1566852791069179918,
-  "board_day": "2026-12-06",
+  "board_day": "2026-12-07",
   "checks": {
-    "1576994035594301616": {
-      "name": "Citadel Launch",
-      "url": "https://www.citadel.com/careers/programs-and-events/",
-      "created": "2026-11-30T16:11:19.384804+00:00"
+    "1579532054876524616": {
+      "name": "Discover Citadel",
+      "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
+      "created": "2026-12-07T16:16:29.662557+00:00"
     },
-    "1576994045040005296": {
-      "name": "City Early ID",
-      "url": "http://careers.citi.com/Careers/index/#/universityprogram",
-      "created": "2026-11-30T16:11:21.163678+00:00"
+    "1579532062677930005": {
+      "name": "Dropbox Launch",
+      "url": "https://www.dropbox.jobs/",
+      "created": "2026-12-07T16:16:31.810996+00:00"
     },
-    "1576994052887285934": {
-      "name": "Google CS Research Mentorship Program",
-      "url": "https://research.google/outreach/csrmp/",
-      "created": "2026-11-30T16:11:23.149308+00:00"
+    "1579532070458499204": {
+      "name": "Global Technology Freshman Summer Analyst Program",
+      "url": "https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html",
+      "created": "2026-12-07T16:16:33.503309+00:00"
     },
-    "1576994060982296619": {
-      "name": "SPARX Internship - ABK",
-      "url": "https://careers.blizzard.com/global/en/earlycareers",
-      "created": "2026-11-30T16:11:24.779756+00:00"
+    "1579532077634822265": {
+      "name": "NYU CDS Undergraduate Research Program (CURP)",
+      "url": "https://cds.nyu.edu/curp/",
+      "created": "2026-12-07T16:16:35.002791+00:00"
     },
-    "1576994067819143260": {
-      "name": "Blackstone Future Women Leaders",
+    "1579532084115017799": {
+      "name": "Blackstone Future Women Innovators Program",
       "url": "https://www.blackstone.com/careers/diversity-inclusion",
-      "created": "2026-11-30T16:11:26.574759+00:00"
+      "created": "2026-12-07T16:16:36.579166+00:00"
     }
   },
   "history": [
@@ -216,6 +218,34 @@
     },
     {
       "week": "2026-W48",
+      "type": "Fellowship",
+      "new": true,
+      "open": true,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W50",
+      "type": "Underclassmen program",
+      "new": false,
+      "open": false,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W50",
+      "type": "Underclassmen program",
+      "new": false,
+      "open": false,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W50",
+      "type": "Fellowship",
+      "new": true,
+      "open": true,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W50",
       "type": "Fellowship",
       "new": true,
       "open": true,
