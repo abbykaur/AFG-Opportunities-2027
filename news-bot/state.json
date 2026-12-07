@@ -26,7 +26,10 @@
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-30T08:17:31.069862+00:00",
     "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": "2026-11-30T08:17:32.119081+00:00",
     "https://www.youtube.com/watch?v=5eON_8rgKzk": "2026-11-30T08:17:33.085710+00:00",
-    "https://www.youtube.com/watch?v=JDsFHmq9hlA": "2026-11-30T08:17:34.147134+00:00"
+    "https://www.youtube.com/watch?v=JDsFHmq9hlA": "2026-11-30T08:17:34.147134+00:00",
+    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": "2026-12-07T08:04:22.903627+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": "2026-12-07T08:04:24.106966+00:00",
+    "https://www.youtube.com/watch?v=HyOg_PdrvGg": "2026-12-07T08:04:25.269501+00:00"
   },
   "drafts": {
     "1576874790713819148": {
@@ -104,10 +107,36 @@
       "category": "Official labs",
       "created": "2026-11-30T08:17:34.147134+00:00",
       "carried": true
+    },
+    "1579408217606463541": {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "blurb": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "tag": "Startups & Funding",
+      "created": "2026-12-07T08:04:22.903627+00:00"
+    },
+    "1579408222165405740": {
+      "title": "Apple could build an App Store for AI agents",
+      "blurb": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "tag": "Tools",
+      "created": "2026-12-07T08:04:24.106966+00:00"
+    },
+    "1579408227349696543": {
+      "title": "Getting started with dots",
+      "blurb": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention.",
+      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "kind": "video",
+      "category": "Official labs",
+      "created": "2026-12-07T08:04:25.269501+00:00"
     }
   },
   "last_message_id": 1578486751649865872,
-  "drafted_week": "2026-W49",
+  "drafted_week": "2026-W50",
   "roundup_week": "2026-W49",
   "history": [
     {
