@@ -26,11 +26,88 @@
     "https://www.youtube.com/watch?v=JDsFHmq9hlA": "2026-11-30T08:17:34.147134+00:00",
     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": "2026-12-07T08:04:22.903627+00:00",
     "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": "2026-12-07T08:04:24.106966+00:00",
-    "https://www.youtube.com/watch?v=HyOg_PdrvGg": "2026-12-07T08:04:25.269501+00:00"
+    "https://www.youtube.com/watch?v=HyOg_PdrvGg": "2026-12-07T08:04:25.269501+00:00",
+    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": "2026-12-14T14:00:17.247839+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": "2026-12-14T14:00:18.770750+00:00",
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": "2026-12-14T14:00:19.979885+00:00",
+    "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/": "2026-12-14T14:00:21.460824+00:00",
+    "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-14T14:00:23.375367+00:00",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": "2026-12-14T14:00:25.353217+00:00",
+    "https://www.youtube.com/watch?v=DqJv5m-Tr6s": "2026-12-14T14:00:27.649242+00:00",
+    "https://www.youtube.com/watch?v=9cAkSBXcPUk": "2026-12-14T14:00:28.789750+00:00"
   },
-  "drafts": {},
-  "last_message_id": 1579408227349696543,
-  "drafted_week": "2026-W50",
+  "drafts": {
+    "1582034499003490368": {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "blurb": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "tag": null,
+      "created": "2026-12-14T14:00:17.247839+00:00"
+    },
+    "1582034505483554988": {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "blurb": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "tag": "Research",
+      "created": "2026-12-14T14:00:18.770750+00:00"
+    },
+    "1582034510625767495": {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "blurb": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "tag": "Startups & Funding",
+      "created": "2026-12-14T14:00:19.979885+00:00"
+    },
+    "1582034516833206326": {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "blurb": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "tag": "Careers",
+      "created": "2026-12-14T14:00:21.460824+00:00"
+    },
+    "1582034524836069487": {
+      "title": "Introducing GPT‑6.3 Astra",
+      "blurb": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "created": "2026-12-14T14:00:23.375367+00:00"
+    },
+    "1582034537641156733": {
+      "title": "Easing power grid congestion",
+      "blurb": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "tag": null,
+      "created": "2026-12-14T14:00:25.353217+00:00"
+    },
+    "1582034542649147494": {
+      "title": "Introducing GPT-6.3 Astra",
+      "blurb": "GPT-6.3 Astra is building things end to end no model could complete before.",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "kind": "video",
+      "category": "Official labs",
+      "created": "2026-12-14T14:00:27.649242+00:00"
+    },
+    "1582034547862929514": {
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "blurb": "",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "source": "Two Minute Papers",
+      "tag": null,
+      "kind": "video",
+      "category": "Paper breakdowns",
+      "created": "2026-12-14T14:00:28.789750+00:00"
+    }
+  },
+  "last_message_id": 1581121272832860232,
+  "drafted_week": "2026-W51",
   "roundup_week": "2026-W50",
   "history": [
     {
