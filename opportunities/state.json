@@ -1,39 +1,5 @@
 {
   "drafts": {
-    "1576994025532297338": {
-      "name": "Two Sigma Freshman Software Engineer Internship",
-      "url": "https://careers.twosigma.com/",
-      "type": "Underclassmen program",
-      "who": "Freshman",
-      "deadline_month": 12,
-      "women": null,
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-11-30T16:11:14.699173+00:00",
-      "carried": true
-    },
-    "1576994030414340287": {
-      "name": "DoorDash AI Research Fellowship Intern",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
-      "type": "Fellowship",
-      "who": "All students",
-      "deadline_month": null,
-      "women": null,
-      "source": "SimplifyJobs",
-      "status": "open",
-      "deadline": null,
-      "checked": "2026-11-30",
-      "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
-      "via": "postings",
-      "new": true,
-      "created": "2026-11-30T16:11:15.868309+00:00",
-      "carried": true
-    },
     "1579532031724093574": {
       "name": "BlackRock CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
       "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
@@ -48,7 +14,8 @@
       "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
       "via": "postings",
       "new": true,
-      "created": "2026-12-07T16:16:22.420108+00:00"
+      "created": "2026-12-07T16:16:22.420108+00:00",
+      "carried": true
     },
     "1579532037163974781": {
       "name": "Blackstone Future Women Leaders",
@@ -64,7 +31,8 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-12-07T16:16:23.848808+00:00"
+      "created": "2026-12-07T16:16:23.848808+00:00",
+      "carried": true
     },
     "1579532042524303504": {
       "name": "Brown + Google exploreCSR",
@@ -80,7 +48,8 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-12-07T16:16:25.087356+00:00"
+      "created": "2026-12-07T16:16:25.087356+00:00",
+      "carried": true
     },
     "1579532048022896681": {
       "name": "D.E. Shaw Research Undergraduate Fellowship",
@@ -96,7 +65,40 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-12-07T16:16:26.375852+00:00"
+      "created": "2026-12-07T16:16:26.375852+00:00",
+      "carried": true
+    },
+    "1581977521937981492": {
+      "name": "NYU CDS Undergraduate Research Program (CURP)",
+      "url": "https://cds.nyu.edu/curp/",
+      "type": "Research program",
+      "who": "All students",
+      "deadline_month": 12,
+      "women": null,
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-12-14T10:13:52.886304+00:00"
+    },
+    "1581977526576615435": {
+      "name": "Discover Citadel",
+      "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
+      "type": "Insight / exploratory",
+      "who": "Freshman, Sophomore",
+      "deadline_month": 12,
+      "women": null,
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-12-14T10:13:53.952316+00:00"
     }
   },
   "drafted": {
@@ -119,10 +121,12 @@
     "blackrockcunysophomoreinterntechnologydataanalyticsmodeling": "2026-12-07T16:16:22.420108+00:00",
     "blackstonefuturewomenleaders": "2026-12-07T16:16:23.848808+00:00",
     "browngoogleexplorecsr": "2026-12-07T16:16:25.087356+00:00",
-    "deshawresearchundergraduatefellowship": "2026-12-07T16:16:26.375852+00:00"
+    "deshawresearchundergraduatefellowship": "2026-12-07T16:16:26.375852+00:00",
+    "nyucdsundergraduateresearchprogramcurp": "2026-12-14T10:13:52.886304+00:00",
+    "discovercitadel": "2026-12-14T10:13:53.952316+00:00"
   },
   "last_message_id": 1579532084115017799,
-  "drafted_week": "2026-W50",
+  "drafted_week": "2026-W51",
   "board_message_id": 1566852791069179918,
   "board_day": "2026-12-13",
   "checks": {
@@ -150,6 +154,31 @@
       "name": "Blackstone Future Women Innovators Program",
       "url": "https://www.blackstone.com/careers/diversity-inclusion",
       "created": "2026-12-07T16:16:36.579166+00:00"
+    },
+    "1581977532591509556": {
+      "name": "Two Sigma Freshman Software Engineer Internship",
+      "url": "https://careers.twosigma.com/",
+      "created": "2026-12-14T10:13:56.966814+00:00"
+    },
+    "1581977542062252143": {
+      "name": "Jefferies Inspiring Women in Finance",
+      "url": "https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/66-Inspiring-Women-for-Finance-Symposium/en-GB",
+      "created": "2026-12-14T10:13:59.334650+00:00"
+    },
+    "1581977549108678828": {
+      "name": "Barclays Sophomore Springboard",
+      "url": "https://joinus.barclays/americas/diversity-programs-career/sophomore-springboard-diversity-program/",
+      "created": "2026-12-14T10:14:01.107633+00:00"
+    },
+    "1581977556561825886": {
+      "name": "Blackstone Diverse Leaders Program",
+      "url": "https://www.blackstone.com/careers/diversity-inclusion",
+      "created": "2026-12-14T10:14:02.799220+00:00"
+    },
+    "1581977565474848769": {
+      "name": "Evercore’s Sophomore Diversity Seminar",
+      "url": "https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/1/opp/567-Evercore-Sophomore-Diversity-Seminar-Investment-Banking-Simulation-Friday-March-13-2020/en-GB",
+      "created": "2026-12-14T10:14:04.947602+00:00"
     }
   },
   "history": [
@@ -246,6 +275,20 @@
     },
     {
       "week": "2026-W50",
+      "type": "Fellowship",
+      "new": true,
+      "open": true,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W51",
+      "type": "Underclassmen program",
+      "new": false,
+      "open": false,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W51",
       "type": "Fellowship",
       "new": true,
       "open": true,
