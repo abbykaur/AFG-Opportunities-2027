@@ -125,36 +125,11 @@
     "nyucdsundergraduateresearchprogramcurp": "2026-12-14T10:13:52.886304+00:00",
     "discovercitadel": "2026-12-14T10:13:53.952316+00:00"
   },
-  "last_message_id": 1579532084115017799,
+  "last_message_id": 1581977565474848769,
   "drafted_week": "2026-W51",
   "board_message_id": 1566852791069179918,
-  "board_day": "2026-12-13",
+  "board_day": "2026-12-14",
   "checks": {
-    "1579532054876524616": {
-      "name": "Discover Citadel",
-      "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
-      "created": "2026-12-07T16:16:29.662557+00:00"
-    },
-    "1579532062677930005": {
-      "name": "Dropbox Launch",
-      "url": "https://www.dropbox.jobs/",
-      "created": "2026-12-07T16:16:31.810996+00:00"
-    },
-    "1579532070458499204": {
-      "name": "Global Technology Freshman Summer Analyst Program",
-      "url": "https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html",
-      "created": "2026-12-07T16:16:33.503309+00:00"
-    },
-    "1579532077634822265": {
-      "name": "NYU CDS Undergraduate Research Program (CURP)",
-      "url": "https://cds.nyu.edu/curp/",
-      "created": "2026-12-07T16:16:35.002791+00:00"
-    },
-    "1579532084115017799": {
-      "name": "Blackstone Future Women Innovators Program",
-      "url": "https://www.blackstone.com/careers/diversity-inclusion",
-      "created": "2026-12-07T16:16:36.579166+00:00"
-    },
     "1581977532591509556": {
       "name": "Two Sigma Freshman Software Engineer Internship",
       "url": "https://careers.twosigma.com/",
