@@ -4,7 +4,7 @@
 
 ### Fellowships, freshman & sophomore programs, and scholarships for women in tech & AI
 
-[![Stars](https://img.shields.io/github/stars/abbykaur/AFG-Opportunities-2027?style=flat&label=Stars&color=8b5cf6)](https://github.com/abbykaur/AFG-Opportunities-2027/stargazers) [![Updated](https://img.shields.io/github/last-commit/abbykaur/AFG-Opportunities-2027?label=Updated&color=22c55e)](https://github.com/abbykaur/AFG-Opportunities-2027/commits) [![Open now](https://img.shields.io/badge/Open_now-4-22c55e)](#-open-now) [![For women](https://img.shields.io/badge/For_women-21-a855f7)](#-for-women) [![Discord](https://img.shields.io/badge/Discord-AI_First_Girls-5865F2?logo=discord&logoColor=white)](https://discord.gg/6BBkjMJURt)
+[![Stars](https://img.shields.io/github/stars/abbykaur/AFG-Opportunities-2027?style=flat&label=Stars&color=8b5cf6)](https://github.com/abbykaur/AFG-Opportunities-2027/stargazers) [![Updated](https://img.shields.io/github/last-commit/abbykaur/AFG-Opportunities-2027?label=Updated&color=22c55e)](https://github.com/abbykaur/AFG-Opportunities-2027/commits) [![Open now](https://img.shields.io/badge/Open_now-2-22c55e)](#-open-now) [![For women](https://img.shields.io/badge/For_women-21-a855f7)](#-for-women) [![Discord](https://img.shields.io/badge/Discord-AI_First_Girls-5865F2?logo=discord&logoColor=white)](https://discord.gg/6BBkjMJURt)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 **Contribute in 60 seconds:** [➕ Suggest a program](../../issues/new?template=suggest-program.yml) · [🔁 Report one that's open, closed, or wrong](../../issues/new?template=report-program.yml) · or post it in **#opportunities** on [Discord](https://discord.gg/6BBkjMJURt).
 
-**4 open now** · **21 for women** · 3 checked in the last 30 days · updated December 2026
+**2 open now** · **21 for women** · 3 checked in the last 30 days · updated December 2026
 
 ---
 
@@ -23,7 +23,7 @@
 
 💜 **[For women](#-for-women)** (21)
 
-🎓 **[Underclassmen programs](#-underclassmen-programs)** (25 · ✅ 3 open)
+🎓 **[Underclassmen programs](#-underclassmen-programs)** (25 · ✅ 2 open)
 
 🌱 **[Fellowships](#-fellowships)** (29)
 
@@ -35,7 +35,7 @@
 
 🔬 **[Research programs](#-research-programs)** (9)
 
-🤝 **[Mentorship](#-mentorship)** (5 · ✅ 1 open)
+🤝 **[Mentorship](#-mentorship)** (5)
 
 ---
 
@@ -56,8 +56,6 @@
 |---|---|---|---|---|
 | [JPMorganChase Fellowship Program](https://www.jpmorganchase.com/careers/explore-opportunities/programs/jpmcfellowship) | Sophomore | Underclassmen program | ✅ [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807232) | ~Sep |
 | [Microsoft Explore](https://careers.microsoft.com/students/us/en/usexploremicrosoftprogram) | Freshman, Sophomore | Underclassmen program | ✅ [Apply](https://apply.careers.microsoft.com/careers/job/1970393556925823) | — |
-| [Rewriting the Code](https://rewritingthecode.org/) | 💗 Women-focused · All students | Mentorship | ✅ Open | — |
-| [Visa Sophomore Internship Program](https://www.visa.com/careers/) | Sophomore | Underclassmen program | ✅ [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Ashburn-VA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF089878W) | — |
 
 ## 💜 For women
 
@@ -65,7 +63,6 @@ Programs made for women. Everything else on this board is open to women too.
 
 | Program | For | Type | Status | Deadline |
 |---|---|---|---|---|
-| [Rewriting the Code](https://rewritingthecode.org/) | 💗 Women-focused · All students | Mentorship | ✅ Open | — |
 | [SWE Scholarships (current undergraduates)](https://swe.org/scholarships-overview/) | 💗 Women-focused · Sophomore, Junior | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Scholarships%20%28current%20undergraduates%29) | **Feb 1** |
 | [SWE Emerging First Year Scholarships](https://swe.org/scholarships-overview/#emerging-first-year) | 💗 Women-focused · Freshman | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Emerging%20First%20Year%20Scholarships) | **Mar 31** |
 | [BHW Women in STEM Scholarship](https://thebhwgroup.com/scholarship) | 💜 Women only · All students | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=BHW%20Women%20in%20STEM%20Scholarship) | **Apr 30** |
@@ -85,6 +82,7 @@ Programs made for women. Everything else on this board is open to women too.
 | [Break Through Tech Agentic AI Program](https://www.breakthroughtech.org/programs/#agentic-ai) | 💗 Women-focused · All students | Fellowship | ❓ [Update](../../issues/new?template=report-program.yml&name=Break%20Through%20Tech%20Agentic%20AI%20Program) | — |
 | [Break Through Tech Sprinternship](https://www.breakthroughtech.org/programs/) | 💗 Women-focused · Freshman, Sophomore | Underclassmen program | ❓ [Update](../../issues/new?template=report-program.yml&name=Break%20Through%20Tech%20Sprinternship) | — |
 | [Girls Who Code College Loops](https://girlswhocode.com/programs/college-and-career) | 💜 Women only · All students | Mentorship | ❓ [Update](../../issues/new?template=report-program.yml&name=Girls%20Who%20Code%20College%20Loops) | — |
+| [Rewriting the Code](https://rewritingthecode.org/) | 💗 Women-focused · All students | Mentorship | ❓ [Update](../../issues/new?template=report-program.yml&name=Rewriting%20the%20Code) | — |
 | [WiML Mentorship (Women in Machine Learning)](https://www.wiml.org/) | 💗 Women-focused · All students | Mentorship | ❓ [Update](../../issues/new?template=report-program.yml&name=WiML%20Mentorship%20%28Women%20in%20Machine%20Learning%29) | — |
 
 ## 🔥 Coming up (December – January)
@@ -120,7 +118,6 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 |---|---|---|---|---|
 | [JPMorganChase Fellowship Program](https://www.jpmorganchase.com/careers/explore-opportunities/programs/jpmcfellowship) | Sophomore | ✅ [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807232) | ~Sep | Dec 16 |
 | [Microsoft Explore](https://careers.microsoft.com/students/us/en/usexploremicrosoftprogram) | Freshman, Sophomore | ✅ [Apply](https://apply.careers.microsoft.com/careers/job/1970393556925823) | — | Dec 3 |
-| [Visa Sophomore Internship Program](https://www.visa.com/careers/) | Sophomore | ✅ [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Ashburn-VA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF089878W) | — | Nov 1 |
 | [Dropbox Launch](https://www.dropbox.jobs/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Dropbox%20Launch) | ~Dec | — |
 | [Global Technology Freshman Summer Analyst Program](https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Global%20Technology%20Freshman%20Summer%20Analyst%20Program) | ~Dec | — |
 | [Two Sigma Freshman Software Engineer Internship](https://careers.twosigma.com/) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Two%20Sigma%20Freshman%20Software%20Engineer%20Internship) | ~Dec | — |
@@ -143,6 +140,7 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 | [Google STEP Internship](https://buildyourfuture.withgoogle.com/programs/step) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Google%20STEP%20Internship) | — | — |
 | [Jane Street Immersion Program (JSIP)](https://www.janestreet.com/join-jane-street/programs-and-events/jsip/) | Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Jane%20Street%20Immersion%20Program%20%28JSIP%29) | — | — |
 | [NASA](https://intern.nasa.gov/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=NASA) | — | — |
+| [Visa Sophomore Internship Program](https://www.visa.com/careers/) | Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Visa%20Sophomore%20Internship%20Program) | — | Nov 1 |
 
 ## 🌱 Fellowships
 
@@ -260,10 +258,10 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 
 | Program | For | Status | Deadline | Checked |
 |---|---|---|---|---|
-| [Rewriting the Code](https://rewritingthecode.org/) | 💗 Women-focused · All students | ✅ Open | — | Nov 1 |
 | [Uber Career Prep Fellowship](https://www.hiddengeniusproject.org/ubercareerprep/) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Uber%20Career%20Prep%20Fellowship) | ~Sep | — |
 | [Management Leadership for Tomorrow Career Prep SWE Track](https://mlt.org/career-prep/) | Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Management%20Leadership%20for%20Tomorrow%20Career%20Prep%20SWE%20Track) | ~Oct | — |
 | [Girls Who Code College Loops](https://girlswhocode.com/programs/college-and-career) | 💜 Women only · All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Girls%20Who%20Code%20College%20Loops) | — | — |
+| [Rewriting the Code](https://rewritingthecode.org/) | 💗 Women-focused · All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Rewriting%20the%20Code) | — | Nov 1 |
 | [WiML Mentorship (Women in Machine Learning)](https://www.wiml.org/) | 💗 Women-focused · All students | ❓ [Update](../../issues/new?template=report-program.yml&name=WiML%20Mentorship%20%28Women%20in%20Machine%20Learning%29) | — | — |
 
 ## FAQ

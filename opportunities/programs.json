@@ -1428,12 +1428,11 @@
     "deadline_month": null,
     "women": null,
     "source": "LuisaE/opportunities",
-    "status": "open",
+    "status": "unconfirmed",
     "deadline": null,
     "checked": "2026-11-01",
     "added": "2026-11-01",
     "via": "checked",
-    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Ashburn-VA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF089878W",
     "match": "Sophomore"
   },
   {
@@ -1500,7 +1499,7 @@
     "deadline_month": null,
     "women": "focused",
     "source": "AFG research",
-    "status": "open",
+    "status": "unconfirmed",
     "deadline": null,
     "checked": "2026-11-01",
     "added": "2026-11-01",
