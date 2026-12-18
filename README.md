@@ -117,7 +117,7 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 | Program | For | Status | Deadline | Checked |
 |---|---|---|---|---|
 | [JPMorganChase Fellowship Program](https://www.jpmorganchase.com/careers/explore-opportunities/programs/jpmcfellowship) | Sophomore | ✅ [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807232) | ~Sep | Dec 16 |
-| [Microsoft Explore](https://careers.microsoft.com/students/us/en/usexploremicrosoftprogram) | Freshman, Sophomore | ✅ [Apply](https://apply.careers.microsoft.com/careers/job/1970393556925823) | — | Dec 3 |
+| [Microsoft Explore](https://careers.microsoft.com/students/us/en/usexploremicrosoftprogram) | Freshman, Sophomore | ✅ [Apply](https://apply.careers.microsoft.com/careers/job/1970393556925823) | — | Dec 18 |
 | [Dropbox Launch](https://www.dropbox.jobs/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Dropbox%20Launch) | ~Dec | — |
 | [Global Technology Freshman Summer Analyst Program](https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Global%20Technology%20Freshman%20Summer%20Analyst%20Program) | ~Dec | — |
 | [Two Sigma Freshman Software Engineer Internship](https://careers.twosigma.com/) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Two%20Sigma%20Freshman%20Software%20Engineer%20Internship) | ~Dec | — |
