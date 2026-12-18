@@ -35,7 +35,8 @@
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch",
       "tag": null,
-      "created": "2026-12-14T14:00:17.247839+00:00"
+      "created": "2026-12-14T14:00:17.247839+00:00",
+      "carried": true
     },
     "1582034505483554988": {
       "title": "Researchers derailed AI cyberattacks with video games",
@@ -43,7 +44,8 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "The Verge",
       "tag": "Research",
-      "created": "2026-12-14T14:00:18.770750+00:00"
+      "created": "2026-12-14T14:00:18.770750+00:00",
+      "carried": true
     },
     "1582034510625767495": {
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -51,7 +53,8 @@
       "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "source": "MIT Technology Review",
       "tag": "Startups & Funding",
-      "created": "2026-12-14T14:00:19.979885+00:00"
+      "created": "2026-12-14T14:00:19.979885+00:00",
+      "carried": true
     },
     "1582034516833206326": {
       "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
@@ -59,23 +62,8 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
       "source": "Ars Technica",
       "tag": "Careers",
-      "created": "2026-12-14T14:00:21.460824+00:00"
-    },
-    "1582034524836069487": {
-      "title": "Introducing GPT‑6.3 Astra",
-      "blurb": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "tag": "Models & Releases",
-      "created": "2026-12-14T14:00:23.375367+00:00"
-    },
-    "1582034537641156733": {
-      "title": "Easing power grid congestion",
-      "blurb": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "tag": null,
-      "created": "2026-12-14T14:00:25.353217+00:00"
+      "created": "2026-12-14T14:00:21.460824+00:00",
+      "carried": true
     },
     "1582034542649147494": {
       "title": "Introducing GPT-6.3 Astra",
@@ -85,22 +73,13 @@
       "tag": "Models & Releases",
       "kind": "video",
       "category": "Official labs",
-      "created": "2026-12-14T14:00:27.649242+00:00"
-    },
-    "1582034547862929514": {
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "blurb": "",
-      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "source": "Two Minute Papers",
-      "tag": null,
-      "kind": "video",
-      "category": "Paper breakdowns",
-      "created": "2026-12-14T14:00:28.789750+00:00"
+      "created": "2026-12-14T14:00:27.649242+00:00",
+      "carried": true
     }
   },
   "last_message_id": 1582034547862929514,
   "drafted_week": "2026-W51",
-  "roundup_week": "2026-W50",
+  "roundup_week": "2026-W51",
   "history": [
     {
       "week": "2026-W45",
@@ -429,6 +408,30 @@
       "source": "OpenAI",
       "tag": "Models & Releases",
       "decision": "approved"
+    },
+    {
+      "week": "2026-W51",
+      "kind": "article",
+      "category": null,
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "decision": "rejected"
+    },
+    {
+      "week": "2026-W51",
+      "kind": "article",
+      "category": null,
+      "source": "Google DeepMind",
+      "tag": null,
+      "decision": "rejected"
+    },
+    {
+      "week": "2026-W51",
+      "kind": "video",
+      "category": "Paper breakdowns",
+      "source": "Two Minute Papers",
+      "tag": null,
+      "decision": "rejected"
     }
   ]
 }
