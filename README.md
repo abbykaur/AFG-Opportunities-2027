@@ -15,7 +15,7 @@
 
 **Contribute in 60 seconds:** [➕ Suggest a program](../../issues/new?template=suggest-program.yml) · [🔁 Report one that's open, closed, or wrong](../../issues/new?template=report-program.yml) · or post it in **#opportunities** on [Discord](https://discord.gg/6BBkjMJURt).
 
-**2 open now** · **21 for women** · 3 checked in the last 30 days · updated December 2026
+**2 open now** · **21 for women** · 2 checked in the last 30 days · updated December 2026
 
 ---
 
