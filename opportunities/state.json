@@ -1,73 +1,5 @@
 {
   "drafts": {
-    "1579532031724093574": {
-      "name": "BlackRock CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
-      "type": "Underclassmen program",
-      "who": "Sophomore",
-      "deadline_month": null,
-      "women": null,
-      "source": "SimplifyJobs",
-      "status": "open",
-      "deadline": null,
-      "checked": "2026-12-07",
-      "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
-      "via": "postings",
-      "new": true,
-      "created": "2026-12-07T16:16:22.420108+00:00",
-      "carried": true
-    },
-    "1579532037163974781": {
-      "name": "Blackstone Future Women Leaders",
-      "url": "https://www.blackstone.com/careers/diversity-inclusion",
-      "type": "Insight / exploratory",
-      "who": "Sophomore",
-      "deadline_month": 12,
-      "women": "only",
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-12-07T16:16:23.848808+00:00",
-      "carried": true
-    },
-    "1579532042524303504": {
-      "name": "Brown + Google exploreCSR",
-      "url": "http://explorecsr.cs.brown.edu/?fbclid=IwAR0wxlRlNNpk7vKRy0-fYEs7qFQ3Ogp0GCCiIbVhJW1M24ZH4UnIsLVkyag",
-      "type": "Research program",
-      "who": "All students",
-      "deadline_month": 12,
-      "women": null,
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-12-07T16:16:25.087356+00:00",
-      "carried": true
-    },
-    "1579532048022896681": {
-      "name": "D.E. Shaw Research Undergraduate Fellowship",
-      "url": "https://www.deshawresearch.com/stemfellowship/",
-      "type": "Research program",
-      "who": "Freshman, Sophomore",
-      "deadline_month": 12,
-      "women": null,
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-12-07T16:16:26.375852+00:00",
-      "carried": true
-    },
     "1581977521937981492": {
       "name": "NYU CDS Undergraduate Research Program (CURP)",
       "url": "https://cds.nyu.edu/curp/",
@@ -82,7 +14,8 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-12-14T10:13:52.886304+00:00"
+      "created": "2026-12-14T10:13:52.886304+00:00",
+      "carried": true
     },
     "1581977526576615435": {
       "name": "Discover Citadel",
@@ -98,7 +31,72 @@
       "apply_url": null,
       "via": null,
       "new": null,
-      "created": "2026-12-14T10:13:53.952316+00:00"
+      "created": "2026-12-14T10:13:53.952316+00:00",
+      "carried": true
+    },
+    "1584604743748296858": {
+      "name": "NVIDIA Ignite Program",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+      "type": "Underclassmen program",
+      "who": "Freshman, Sophomore",
+      "deadline_month": 1,
+      "women": null,
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-12-21T16:13:31.342479+00:00"
+    },
+    "1584604749385310259": {
+      "name": "Vmax AI Corp Research Fellow - Mechanistic Interpretability",
+      "url": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application?embed=true",
+      "type": "Fellowship",
+      "who": "All students",
+      "deadline_month": null,
+      "women": null,
+      "source": "SimplifyJobs",
+      "status": "open",
+      "deadline": null,
+      "checked": "2026-12-21",
+      "apply_url": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application?embed=true",
+      "via": "postings",
+      "new": true,
+      "created": "2026-12-21T16:13:32.554277+00:00"
+    },
+    "1584604753273425931": {
+      "name": "Marsh Data & Analytics Research Fellow - Data & Analytics Research Fellowship",
+      "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Research-Fellowship---Newcastle-upon-Tyne_R_327852-1",
+      "type": "Fellowship",
+      "who": "All students",
+      "deadline_month": null,
+      "women": null,
+      "source": "SimplifyJobs",
+      "status": "open",
+      "deadline": null,
+      "checked": "2026-12-21",
+      "apply_url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Research-Fellowship---Newcastle-upon-Tyne_R_327852-1",
+      "via": "postings",
+      "new": true,
+      "created": "2026-12-21T16:13:33.653966+00:00"
+    },
+    "1584604757002035463": {
+      "name": "Blackstone Future Women Innovators Program",
+      "url": "https://www.blackstone.com/careers/diversity-inclusion",
+      "type": "Insight / exploratory",
+      "who": "All students",
+      "deadline_month": 1,
+      "women": "only",
+      "source": "LuisaE/opportunities",
+      "status": "unconfirmed",
+      "deadline": null,
+      "checked": null,
+      "apply_url": null,
+      "via": null,
+      "new": null,
+      "created": "2026-12-21T16:13:34.518199+00:00"
     }
   },
   "drafted": {
@@ -123,37 +121,41 @@
     "browngoogleexplorecsr": "2026-12-07T16:16:25.087356+00:00",
     "deshawresearchundergraduatefellowship": "2026-12-07T16:16:26.375852+00:00",
     "nyucdsundergraduateresearchprogramcurp": "2026-12-14T10:13:52.886304+00:00",
-    "discovercitadel": "2026-12-14T10:13:53.952316+00:00"
+    "discovercitadel": "2026-12-14T10:13:53.952316+00:00",
+    "nvidiaigniteprogram": "2026-12-21T16:13:31.342479+00:00",
+    "vmaxaicorpresearchfellowmechanisticinterpretability": "2026-12-21T16:13:32.554277+00:00",
+    "marshdataanalyticsresearchfellowdataanalyticsresearchfellowship": "2026-12-21T16:13:33.653966+00:00",
+    "blackstonefuturewomeninnovatorsprogram": "2026-12-21T16:13:34.518199+00:00"
   },
   "last_message_id": 1581977565474848769,
-  "drafted_week": "2026-W51",
+  "drafted_week": "2026-W52",
   "board_message_id": 1566852791069179918,
-  "board_day": "2026-12-20",
+  "board_day": "2026-12-21",
   "checks": {
-    "1581977532591509556": {
-      "name": "Two Sigma Freshman Software Engineer Internship",
-      "url": "https://careers.twosigma.com/",
-      "created": "2026-12-14T10:13:56.966814+00:00"
-    },
-    "1581977542062252143": {
-      "name": "Jefferies Inspiring Women in Finance",
-      "url": "https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/66-Inspiring-Women-for-Finance-Symposium/en-GB",
-      "created": "2026-12-14T10:13:59.334650+00:00"
-    },
-    "1581977549108678828": {
-      "name": "Barclays Sophomore Springboard",
-      "url": "https://joinus.barclays/americas/diversity-programs-career/sophomore-springboard-diversity-program/",
-      "created": "2026-12-14T10:14:01.107633+00:00"
-    },
-    "1581977556561825886": {
-      "name": "Blackstone Diverse Leaders Program",
+    "1584604763721306133": {
+      "name": "Blackstone Future Women Leaders",
       "url": "https://www.blackstone.com/careers/diversity-inclusion",
-      "created": "2026-12-14T10:14:02.799220+00:00"
+      "created": "2026-12-21T16:13:38.140560+00:00"
     },
-    "1581977565474848769": {
-      "name": "Evercore’s Sophomore Diversity Seminar",
-      "url": "https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/1/opp/567-Evercore-Sophomore-Diversity-Seminar-Investment-Banking-Simulation-Friday-March-13-2020/en-GB",
-      "created": "2026-12-14T10:14:04.947602+00:00"
+    "1584604772575740001": {
+      "name": "Brown + Google exploreCSR",
+      "url": "http://explorecsr.cs.brown.edu/?fbclid=IwAR0wxlRlNNpk7vKRy0-fYEs7qFQ3Ogp0GCCiIbVhJW1M24ZH4UnIsLVkyag",
+      "created": "2026-12-21T16:13:40.256106+00:00"
+    },
+    "1584604780960022753": {
+      "name": "D.E. Shaw Research Undergraduate Fellowship",
+      "url": "https://www.deshawresearch.com/stemfellowship/",
+      "created": "2026-12-21T16:13:41.840926+00:00"
+    },
+    "1584604788459438111": {
+      "name": "Dropbox Launch",
+      "url": "https://www.dropbox.jobs/",
+      "created": "2026-12-21T16:13:43.531408+00:00"
+    },
+    "1584604794536988765": {
+      "name": "Global Technology Freshman Summer Analyst Program",
+      "url": "https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html",
+      "created": "2026-12-21T16:13:44.849262+00:00"
     }
   },
   "history": [
@@ -267,6 +269,34 @@
       "type": "Fellowship",
       "new": true,
       "open": true,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "type": "Underclassmen program",
+      "new": true,
+      "open": true,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "type": "Insight / exploratory",
+      "new": false,
+      "open": false,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "type": "Research program",
+      "new": false,
+      "open": false,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "type": "Research program",
+      "new": false,
+      "open": false,
       "decision": "ignored"
     }
   ]
