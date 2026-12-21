@@ -26,7 +26,13 @@
     "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-14T14:00:23.375367+00:00",
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": "2026-12-14T14:00:25.353217+00:00",
     "https://www.youtube.com/watch?v=DqJv5m-Tr6s": "2026-12-14T14:00:27.649242+00:00",
-    "https://www.youtube.com/watch?v=9cAkSBXcPUk": "2026-12-14T14:00:28.789750+00:00"
+    "https://www.youtube.com/watch?v=9cAkSBXcPUk": "2026-12-14T14:00:28.789750+00:00",
+    "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/": "2026-12-21T15:13:32.241202+00:00",
+    "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic": "2026-12-21T15:13:33.575596+00:00",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "2026-12-21T15:13:35.961297+00:00",
+    "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/": "2026-12-21T15:13:37.301727+00:00",
+    "https://www.youtube.com/watch?v=gTyzGrtjL8Y": "2026-12-21T15:13:38.431251+00:00",
+    "https://www.youtube.com/watch?v=j2OwxOGwadU": "2026-12-21T15:13:39.831558+00:00"
   },
   "drafts": {
     "1582034499003490368": {
@@ -75,10 +81,62 @@
       "category": "Official labs",
       "created": "2026-12-14T14:00:27.649242+00:00",
       "carried": true
+    },
+    "1584589648288677951": {
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "blurb": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "tag": "Tools",
+      "created": "2026-12-21T15:13:32.241202+00:00"
+    },
+    "1584589653787279464": {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "blurb": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our…",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge",
+      "tag": null,
+      "created": "2026-12-21T15:13:33.575596+00:00"
+    },
+    "1584589663610601505": {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "blurb": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "tag": null,
+      "created": "2026-12-21T15:13:35.961297+00:00"
+    },
+    "1584589669306343607": {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "blurb": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "tag": "Startups & Funding",
+      "created": "2026-12-21T15:13:37.301727+00:00"
+    },
+    "1584589674071064670": {
+      "title": "GPT-Live 1.2 is here",
+      "blurb": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time.",
+      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "kind": "video",
+      "category": "Official labs",
+      "created": "2026-12-21T15:13:38.431251+00:00"
+    },
+    "1584589680194883747": {
+      "title": "This solution defies* expectations",
+      "blurb": "3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by…",
+      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "source": "3Blue1Brown",
+      "tag": null,
+      "kind": "video",
+      "category": "Learning",
+      "created": "2026-12-21T15:13:39.831558+00:00"
     }
   },
   "last_message_id": 1583557730382258337,
-  "drafted_week": "2026-W51",
+  "drafted_week": "2026-W52",
   "roundup_week": "2026-W51",
   "history": [
     {
