@@ -34,22 +34,6 @@
       "created": "2026-12-14T10:13:53.952316+00:00",
       "carried": true
     },
-    "1584604743748296858": {
-      "name": "NVIDIA Ignite Program",
-      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
-      "type": "Underclassmen program",
-      "who": "Freshman, Sophomore",
-      "deadline_month": 1,
-      "women": null,
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-12-21T16:13:31.342479+00:00"
-    },
     "1584604749385310259": {
       "name": "Vmax AI Corp Research Fellow - Mechanistic Interpretability",
       "url": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application?embed=true",
@@ -81,22 +65,6 @@
       "via": "postings",
       "new": true,
       "created": "2026-12-21T16:13:33.653966+00:00"
-    },
-    "1584604757002035463": {
-      "name": "Blackstone Future Women Innovators Program",
-      "url": "https://www.blackstone.com/careers/diversity-inclusion",
-      "type": "Insight / exploratory",
-      "who": "All students",
-      "deadline_month": 1,
-      "women": "only",
-      "source": "LuisaE/opportunities",
-      "status": "unconfirmed",
-      "deadline": null,
-      "checked": null,
-      "apply_url": null,
-      "via": null,
-      "new": null,
-      "created": "2026-12-21T16:13:34.518199+00:00"
     }
   },
   "drafted": {
@@ -298,6 +266,20 @@
       "new": false,
       "open": false,
       "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "type": "Underclassmen program",
+      "new": false,
+      "open": false,
+      "decision": "approved"
+    },
+    {
+      "week": "2026-W52",
+      "type": "Insight / exploratory",
+      "new": false,
+      "open": false,
+      "decision": "approved"
     }
   ]
 }
