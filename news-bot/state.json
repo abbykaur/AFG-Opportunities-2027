@@ -27,60 +27,14 @@
     "https://www.youtube.com/watch?v=j2OwxOGwadU": "2026-12-21T15:13:39.831558+00:00"
   },
   "drafts": {
-    "1582034499003490368": {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "blurb": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch",
-      "tag": null,
-      "created": "2026-12-14T14:00:17.247839+00:00",
-      "carried": true
-    },
-    "1582034505483554988": {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "blurb": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
-      "tag": "Research",
-      "created": "2026-12-14T14:00:18.770750+00:00",
-      "carried": true
-    },
-    "1582034510625767495": {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "blurb": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review",
-      "tag": "Startups & Funding",
-      "created": "2026-12-14T14:00:19.979885+00:00",
-      "carried": true
-    },
-    "1582034516833206326": {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "blurb": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "source": "Ars Technica",
-      "tag": "Careers",
-      "created": "2026-12-14T14:00:21.460824+00:00",
-      "carried": true
-    },
-    "1582034542649147494": {
-      "title": "Introducing GPT-6.3 Astra",
-      "blurb": "GPT-6.3 Astra is building things end to end no model could complete before.",
-      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-      "source": "OpenAI",
-      "tag": "Models & Releases",
-      "kind": "video",
-      "category": "Official labs",
-      "created": "2026-12-14T14:00:27.649242+00:00",
-      "carried": true
-    },
     "1584589648288677951": {
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "blurb": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
       "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
       "source": "TechCrunch",
       "tag": "Tools",
-      "created": "2026-12-21T15:13:32.241202+00:00"
+      "created": "2026-12-21T15:13:32.241202+00:00",
+      "carried": true
     },
     "1584589653787279464": {
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -88,15 +42,8 @@
       "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "source": "The Verge",
       "tag": null,
-      "created": "2026-12-21T15:13:33.575596+00:00"
-    },
-    "1584589663610601505": {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "blurb": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with…",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review",
-      "tag": null,
-      "created": "2026-12-21T15:13:35.961297+00:00"
+      "created": "2026-12-21T15:13:33.575596+00:00",
+      "carried": true
     },
     "1584589669306343607": {
       "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -104,7 +51,8 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
       "source": "Ars Technica",
       "tag": "Startups & Funding",
-      "created": "2026-12-21T15:13:37.301727+00:00"
+      "created": "2026-12-21T15:13:37.301727+00:00",
+      "carried": true
     },
     "1584589674071064670": {
       "title": "GPT-Live 1.2 is here",
@@ -114,22 +62,13 @@
       "tag": "Models & Releases",
       "kind": "video",
       "category": "Official labs",
-      "created": "2026-12-21T15:13:38.431251+00:00"
-    },
-    "1584589680194883747": {
-      "title": "This solution defies* expectations",
-      "blurb": "3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by…",
-      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
-      "source": "3Blue1Brown",
-      "tag": null,
-      "kind": "video",
-      "category": "Learning",
-      "created": "2026-12-21T15:13:39.831558+00:00"
+      "created": "2026-12-21T15:13:38.431251+00:00",
+      "carried": true
     }
   },
   "last_message_id": 1584589680194883747,
   "drafted_week": "2026-W52",
-  "roundup_week": "2026-W51",
+  "roundup_week": "2026-W52",
   "history": [
     {
       "week": "2026-W45",
@@ -482,6 +421,62 @@
       "source": "Two Minute Papers",
       "tag": null,
       "decision": "rejected"
+    },
+    {
+      "week": "2026-W52",
+      "kind": "article",
+      "category": null,
+      "source": "TechCrunch",
+      "tag": null,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "kind": "article",
+      "category": null,
+      "source": "The Verge",
+      "tag": "Research",
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "kind": "article",
+      "category": null,
+      "source": "MIT Technology Review",
+      "tag": "Startups & Funding",
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "kind": "article",
+      "category": null,
+      "source": "Ars Technica",
+      "tag": "Careers",
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "kind": "video",
+      "category": "Official labs",
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W52",
+      "kind": "article",
+      "category": null,
+      "source": "MIT Technology Review",
+      "tag": null,
+      "decision": "approved"
+    },
+    {
+      "week": "2026-W52",
+      "kind": "video",
+      "category": "Learning",
+      "source": "3Blue1Brown",
+      "tag": null,
+      "decision": "approved"
     }
   ]
 }
