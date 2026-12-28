@@ -24,7 +24,14 @@
     "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "2026-12-21T15:13:35.961297+00:00",
     "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/": "2026-12-21T15:13:37.301727+00:00",
     "https://www.youtube.com/watch?v=gTyzGrtjL8Y": "2026-12-21T15:13:38.431251+00:00",
-    "https://www.youtube.com/watch?v=j2OwxOGwadU": "2026-12-21T15:13:39.831558+00:00"
+    "https://www.youtube.com/watch?v=j2OwxOGwadU": "2026-12-21T15:13:39.831558+00:00",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "2026-12-28T18:59:26.726344+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "2026-12-28T18:59:28.041502+00:00",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "2026-12-28T18:59:28.994685+00:00",
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": "2026-12-28T18:59:30.327166+00:00",
+    "https://openai.com/index/animating-worlds": "2026-12-28T18:59:31.352596+00:00",
+    "https://www.youtube.com/watch?v=WsdgTvE8N4A": "2026-12-28T18:59:32.436092+00:00",
+    "https://www.youtube.com/watch?v=k6k-l4MAPCg": "2026-12-28T18:59:33.320714+00:00"
   },
   "drafts": {
     "1584589648288677951": {
@@ -64,10 +71,70 @@
       "category": "Official labs",
       "created": "2026-12-21T15:13:38.431251+00:00",
       "carried": true
+    },
+    "1587183214861226209": {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "blurb": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "tag": null,
+      "created": "2026-12-28T18:59:26.726344+00:00"
+    },
+    "1587183220095721667": {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "blurb": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "tag": "Policy & Safety",
+      "created": "2026-12-28T18:59:28.041502+00:00"
+    },
+    "1587183223996293277": {
+      "title": "AI is giving people an extreme case of future shock",
+      "blurb": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "tag": "Models & Releases",
+      "created": "2026-12-28T18:59:28.994685+00:00"
+    },
+    "1587183229792681985": {
+      "title": "2026 was the year that AI changed security forever",
+      "blurb": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "tag": "Policy & Safety",
+      "created": "2026-12-28T18:59:30.327166+00:00"
+    },
+    "1587183234091978986": {
+      "title": "Animating worlds",
+      "blurb": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "tag": null,
+      "created": "2026-12-28T18:59:31.352596+00:00"
+    },
+    "1587183238215114835": {
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "blurb": "",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "source": "Two Minute Papers",
+      "tag": null,
+      "kind": "video",
+      "category": "Paper breakdowns",
+      "created": "2026-12-28T18:59:32.436092+00:00"
+    },
+    "1587183241817751634": {
+      "title": "Introducing OpenAI Voyager",
+      "blurb": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+      "source": "OpenAI",
+      "tag": "Research",
+      "kind": "video",
+      "category": "Official labs",
+      "created": "2026-12-28T18:59:33.320714+00:00"
     }
   },
   "last_message_id": 1586108848157237350,
-  "drafted_week": "2026-W52",
+  "drafted_week": "2026-W53",
   "roundup_week": "2026-W52",
   "history": [
     {
