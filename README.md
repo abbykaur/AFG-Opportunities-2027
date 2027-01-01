@@ -15,7 +15,7 @@
 
 **Contribute in 60 seconds:** [➕ Suggest a program](../../issues/new?template=suggest-program.yml) · [🔁 Report one that's open, closed, or wrong](../../issues/new?template=report-program.yml) · or post it in **#opportunities** on [Discord](https://discord.gg/6BBkjMJURt).
 
-**2 open now** · **21 for women** · 2 checked in the last 30 days · updated December 2026
+**2 open now** · **21 for women** · 2 checked in the last 30 days · updated January 2027
 
 ---
 
@@ -66,7 +66,6 @@ Programs made for women. Everything else on this board is open to women too.
 | [SWE Scholarships (current undergraduates)](https://swe.org/scholarships-overview/) | 💗 Women-focused · Sophomore, Junior | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Scholarships%20%28current%20undergraduates%29) | **Feb 1** |
 | [SWE Emerging First Year Scholarships](https://swe.org/scholarships-overview/#emerging-first-year) | 💗 Women-focused · Freshman | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Emerging%20First%20Year%20Scholarships) | **Mar 31** |
 | [BHW Women in STEM Scholarship](https://thebhwgroup.com/scholarship) | 💜 Women only · All students | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=BHW%20Women%20in%20STEM%20Scholarship) | **Apr 30** |
-| [Blackstone Future Women Leaders](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Leaders) | ~Dec |
 | [Blackstone Future Women Innovators Program](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · All students | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Innovators%20Program) | ~Jan |
 | [Jefferies Inspiring Women in Finance](https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/66-Inspiring-Women-for-Finance-Symposium/en-GB) | 💜 Women only · Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Jefferies%20Inspiring%20Women%20in%20Finance) | ~Jan |
 | [Zonta Women in STEM Award](https://www.zonta.org/Web/Programs/Education/Zonta_Women_in_STEM_Award.aspx) | 💜 Women only · Sophomore, Junior | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=Zonta%20Women%20in%20STEM%20Award) | ~Feb |
@@ -77,6 +76,7 @@ Programs made for women. Everything else on this board is open to women too.
 | [VIP Women in Technology Scholarship (WITS)](https://trustvip.com/wits-program-faqs/) | 💜 Women only · All students | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=VIP%20Women%20in%20Technology%20Scholarship%20%28WITS%29) | ~Jun |
 | [Jane Street Insight](https://www.janestreet.com/join-jane-street/programs-and-events/insight/) | 💜 Women only · All students | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Jane%20Street%20Insight) | ~Jul |
 | [Baird Women in Banking Sophomore Internship](https://www.bairdcareers.com/internships/global-investment-banking-intern-program-us/) | 💗 Women-focused · Sophomore | Underclassmen program | ❓ [Update](../../issues/new?template=report-program.yml&name=Baird%20Women%20in%20Banking%20Sophomore%20Internship) | ~Oct |
+| [Blackstone Future Women Leaders](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Leaders) | ~Dec |
 | [AI4ALL Ignite](https://ai-4-all.org/ai4all-ignite/) | 💗 Women-focused · All students | Fellowship | ❓ [Update](../../issues/new?template=report-program.yml&name=AI4ALL%20Ignite) | — |
 | [AnitaB.org Pass-It-On Awards](https://anitab.org/?p=1433) | 💜 Women only · All students | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=AnitaB.org%20Pass-It-On%20Awards) | — |
 | [Break Through Tech Agentic AI Program](https://www.breakthroughtech.org/programs/#agentic-ai) | 💗 Women-focused · All students | Fellowship | ❓ [Update](../../issues/new?template=report-program.yml&name=Break%20Through%20Tech%20Agentic%20AI%20Program) | — |
@@ -85,20 +85,13 @@ Programs made for women. Everything else on this board is open to women too.
 | [Rewriting the Code](https://rewritingthecode.org/) | 💗 Women-focused · All students | Mentorship | ❓ [Update](../../issues/new?template=report-program.yml&name=Rewriting%20the%20Code) | — |
 | [WiML Mentorship (Women in Machine Learning)](https://www.wiml.org/) | 💗 Women-focused · All students | Mentorship | ❓ [Update](../../issues/new?template=report-program.yml&name=WiML%20Mentorship%20%28Women%20in%20Machine%20Learning%29) | — |
 
-## 🔥 Coming up (December – January)
+## 🔥 Coming up (January – February)
 
 These usually open or close around now. Unless marked ⏳, nobody has confirmed them yet, so check each page.
 
 | Program | For | Type | Status | Usually |
 |---|---|---|---|---|
-| [Blackstone Future Women Leaders](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Leaders) | ~Dec |
-| [Brown + Google exploreCSR](http://explorecsr.cs.brown.edu/?fbclid=IwAR0wxlRlNNpk7vKRy0-fYEs7qFQ3Ogp0GCCiIbVhJW1M24ZH4UnIsLVkyag) | All students | Research program | ❓ [Update](../../issues/new?template=report-program.yml&name=Brown%20%2B%20Google%20exploreCSR) | ~Dec |
-| [D.E. Shaw Research Undergraduate Fellowship](https://www.deshawresearch.com/stemfellowship/) | Freshman, Sophomore | Research program | ❓ [Update](../../issues/new?template=report-program.yml&name=D.E.%20Shaw%20Research%20Undergraduate%20Fellowship) | ~Dec |
-| [Discover Citadel](https://www.citadel.com/careers/programs-and-events/discover-citadel/) | Freshman, Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Discover%20Citadel) | ~Dec |
-| [Dropbox Launch](https://www.dropbox.jobs/) | All students | Underclassmen program | ❓ [Update](../../issues/new?template=report-program.yml&name=Dropbox%20Launch) | ~Dec |
-| [Global Technology Freshman Summer Analyst Program](https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html) | Freshman | Underclassmen program | ❓ [Update](../../issues/new?template=report-program.yml&name=Global%20Technology%20Freshman%20Summer%20Analyst%20Program) | ~Dec |
-| [NYU CDS Undergraduate Research Program (CURP)](https://cds.nyu.edu/curp/) | All students | Research program | ❓ [Update](../../issues/new?template=report-program.yml&name=NYU%20CDS%20Undergraduate%20Research%20Program%20%28CURP%29) | ~Dec |
-| [Two Sigma Freshman Software Engineer Internship](https://careers.twosigma.com/) | Freshman | Underclassmen program | ❓ [Update](../../issues/new?template=report-program.yml&name=Two%20Sigma%20Freshman%20Software%20Engineer%20Internship) | ~Dec |
+| [SWE Scholarships (current undergraduates)](https://swe.org/scholarships-overview/) | 💗 Women-focused · Sophomore, Junior | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=SWE%20Scholarships%20%28current%20undergraduates%29) | **Feb 1** |
 | [Barclays Sophomore Springboard](https://joinus.barclays/americas/diversity-programs-career/sophomore-springboard-diversity-program/) | Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Barclays%20Sophomore%20Springboard) | ~Jan |
 | [Blackstone Diverse Leaders Program](https://www.blackstone.com/careers/diversity-inclusion) | All students | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Diverse%20Leaders%20Program) | ~Jan |
 | [Blackstone Future Women Innovators Program](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · All students | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Innovators%20Program) | ~Jan |
@@ -111,6 +104,11 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 | [Nomura sophomore diversity program](https://nomuracampus.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/338-2020-Explore-Nomura-Sophomore-Diversity-Program/en-GB) | Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Nomura%20sophomore%20diversity%20program) | ~Jan |
 | [NVIDIA Ignite Program](https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/) | Freshman, Sophomore | Underclassmen program | ❓ [Update](../../issues/new?template=report-program.yml&name=NVIDIA%20Ignite%20Program) | ~Jan |
 | [Outreachy](https://www.outreachy.org/) | All students | Fellowship | ❓ [Update](../../issues/new?template=report-program.yml&name=Outreachy) | ~Jan |
+| [Blackrock Find Your Future Forum - Tech](https://blackrock.tal.net/vx/mobile-1/brand-3/candidate/so/pm/1/pl/2/opp/3806-2020-Find-Your-Future-Forum/en-GB) | Sophomore | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackrock%20Find%20Your%20Future%20Forum%20-%20Tech) | ~Feb |
+| [Freshman Diversity Leadership Academy - McKinsey](https://www.mckinsey.com/careers/students/freshman-diversity-leadership-academy/overview) | Freshman | Insight / exploratory | ❓ [Update](../../issues/new?template=report-program.yml&name=Freshman%20Diversity%20Leadership%20Academy%20-%20McKinsey) | ~Feb |
+| [Microsoft New Technologists](https://newtechnologists.com) | All students | Underclassmen program | ❓ [Update](../../issues/new?template=report-program.yml&name=Microsoft%20New%20Technologists) | ~Feb |
+| [thrivecap Fellows](https://fellows.thrivecap.com) | Junior | Fellowship | ❓ [Update](../../issues/new?template=report-program.yml&name=thrivecap%20Fellows) | ~Feb |
+| [Zonta Women in STEM Award](https://www.zonta.org/Web/Programs/Education/Zonta_Women_in_STEM_Award.aspx) | 💜 Women only · Sophomore, Junior | Scholarship | ❓ [Update](../../issues/new?template=report-program.yml&name=Zonta%20Women%20in%20STEM%20Award) | ~Feb |
 
 ## 🎓 Underclassmen programs
 
@@ -118,9 +116,6 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 |---|---|---|---|---|
 | [JPMorganChase Fellowship Program](https://www.jpmorganchase.com/careers/explore-opportunities/programs/jpmcfellowship) | Sophomore | ✅ [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807232) | ~Sep | Dec 31 |
 | [Microsoft Explore](https://careers.microsoft.com/students/us/en/usexploremicrosoftprogram) | Freshman, Sophomore | ✅ [Apply](https://apply.careers.microsoft.com/careers/job/1970393556925823) | — | Dec 18 |
-| [Dropbox Launch](https://www.dropbox.jobs/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Dropbox%20Launch) | ~Dec | — |
-| [Global Technology Freshman Summer Analyst Program](https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Global%20Technology%20Freshman%20Summer%20Analyst%20Program) | ~Dec | — |
-| [Two Sigma Freshman Software Engineer Internship](https://careers.twosigma.com/) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Two%20Sigma%20Freshman%20Software%20Engineer%20Internship) | ~Dec | — |
 | [NVIDIA Ignite Program](https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=NVIDIA%20Ignite%20Program) | ~Jan | — |
 | [Microsoft New Technologists](https://newtechnologists.com) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Microsoft%20New%20Technologists) | ~Feb | — |
 | [Capital One’s Early Internship Program](https://www.capitalonecareers.com/early-internships-program) | Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Capital%20One%E2%80%99s%20Early%20Internship%20Program) | ~Sep | — |
@@ -135,6 +130,9 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 | [Uber STAR](https://jobs.uber.com/en/teams/emerging-talent/) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Uber%20STAR) | ~Oct | — |
 | [Citadel Launch](https://www.citadel.com/careers/programs-and-events/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Citadel%20Launch) | ~Nov | — |
 | [SPARX Internship - ABK](https://careers.blizzard.com/global/en/earlycareers) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=SPARX%20Internship%20-%20ABK) | ~Nov | — |
+| [Dropbox Launch](https://www.dropbox.jobs/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Dropbox%20Launch) | ~Dec | — |
+| [Global Technology Freshman Summer Analyst Program](https://campus.bankofamerica.com/careers/Global-Technology-Freshman-Summer-Analyst-Program-US.html) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Global%20Technology%20Freshman%20Summer%20Analyst%20Program) | ~Dec | — |
+| [Two Sigma Freshman Software Engineer Internship](https://careers.twosigma.com/) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Two%20Sigma%20Freshman%20Software%20Engineer%20Internship) | ~Dec | — |
 | [Amazon Future Engineer](https://www.amazonfutureengineer.com/scholarships) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Amazon%20Future%20Engineer) | — | — |
 | [Break Through Tech Sprinternship](https://www.breakthroughtech.org/programs/) | 💗 Women-focused · Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Break%20Through%20Tech%20Sprinternship) | — | — |
 | [Google STEP Internship](https://buildyourfuture.withgoogle.com/programs/step) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Google%20STEP%20Internship) | — | — |
@@ -180,8 +178,6 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 
 | Program | For | Status | Deadline | Checked |
 |---|---|---|---|---|
-| [Blackstone Future Women Leaders](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Leaders) | ~Dec | — |
-| [Discover Citadel](https://www.citadel.com/careers/programs-and-events/discover-citadel/) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Discover%20Citadel) | ~Dec | — |
 | [Barclays Sophomore Springboard](https://joinus.barclays/americas/diversity-programs-career/sophomore-springboard-diversity-program/) | Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Barclays%20Sophomore%20Springboard) | ~Jan | — |
 | [Blackstone Diverse Leaders Program](https://www.blackstone.com/careers/diversity-inclusion) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Diverse%20Leaders%20Program) | ~Jan | — |
 | [Blackstone Future Women Innovators Program](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Innovators%20Program) | ~Jan | — |
@@ -203,6 +199,8 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 | [Palantir Launch: Spring Program](https://www.palantir.com/careers/students/launch/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Palantir%20Launch%3A%20Spring%20Program) | ~Sep | — |
 | [Technology Inside Track Series Diversity Program](https://joinus.barclays/americas/diversity-programs-career/technology-inside-track-series-diversity-program/) | Junior | ❓ [Update](../../issues/new?template=report-program.yml&name=Technology%20Inside%20Track%20Series%20Diversity%20Program) | ~Sep | — |
 | [City Early ID](http://careers.citi.com/Careers/index/#/universityprogram) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=City%20Early%20ID) | ~Nov | — |
+| [Blackstone Future Women Leaders](https://www.blackstone.com/careers/diversity-inclusion) | 💜 Women only · Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Blackstone%20Future%20Women%20Leaders) | ~Dec | — |
+| [Discover Citadel](https://www.citadel.com/careers/programs-and-events/discover-citadel/) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=Discover%20Citadel) | ~Dec | — |
 | [Bloomberg First Year Insights](https://www.bloomberg.com/company/career/first-year-insights/) | Freshman | ❓ [Update](../../issues/new?template=report-program.yml&name=Bloomberg%20First%20Year%20Insights) | — | — |
 | [Building Entrepreneurial Leaders Program](https://www.bain.com/careers/bel/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Building%20Entrepreneurial%20Leaders%20Program) | — | — |
 | [Capital One’s Tech Summit](https://www.capitalonecareers.com/get-ahead-with-early-career-programs-for-students) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Capital%20One%E2%80%99s%20Tech%20Summit) | — | — |
@@ -244,14 +242,14 @@ These usually open or close around now. Unless marked ⏳, nobody has confirmed 
 
 | Program | For | Status | Deadline | Checked |
 |---|---|---|---|---|
-| [Brown + Google exploreCSR](http://explorecsr.cs.brown.edu/?fbclid=IwAR0wxlRlNNpk7vKRy0-fYEs7qFQ3Ogp0GCCiIbVhJW1M24ZH4UnIsLVkyag) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Brown%20%2B%20Google%20exploreCSR) | ~Dec | — |
-| [D.E. Shaw Research Undergraduate Fellowship](https://www.deshawresearch.com/stemfellowship/) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=D.E.%20Shaw%20Research%20Undergraduate%20Fellowship) | ~Dec | — |
-| [NYU CDS Undergraduate Research Program (CURP)](https://cds.nyu.edu/curp/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=NYU%20CDS%20Undergraduate%20Research%20Program%20%28CURP%29) | ~Dec | — |
 | [Big Data Summer Institute - A SIBS Program](https://sph.umich.edu/bdsi/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Big%20Data%20Summer%20Institute%20-%20A%20SIBS%20Program) | ~Mar | — |
 | [CMU Data Science for Social Good](https://www.dssgfellowship.org) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=CMU%20Data%20Science%20for%20Social%20Good) | ~Mar | — |
 | [Harvey Mudd CS Summer Research](https://www.hmc.edu/cs/research/reu/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Harvey%20Mudd%20CS%20Summer%20Research) | ~Mar | — |
 | [Undergrad Architecture Mentoring (uArch) Workshop](https://sites.google.com/wisc.edu/5thuarchworkshop/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Undergrad%20Architecture%20Mentoring%20%28uArch%29%20Workshop) | ~Mar | — |
 | [Google CS Research Mentorship Program](https://research.google/outreach/csrmp/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Google%20CS%20Research%20Mentorship%20Program) | ~Nov | — |
+| [Brown + Google exploreCSR](http://explorecsr.cs.brown.edu/?fbclid=IwAR0wxlRlNNpk7vKRy0-fYEs7qFQ3Ogp0GCCiIbVhJW1M24ZH4UnIsLVkyag) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=Brown%20%2B%20Google%20exploreCSR) | ~Dec | — |
+| [D.E. Shaw Research Undergraduate Fellowship](https://www.deshawresearch.com/stemfellowship/) | Freshman, Sophomore | ❓ [Update](../../issues/new?template=report-program.yml&name=D.E.%20Shaw%20Research%20Undergraduate%20Fellowship) | ~Dec | — |
+| [NYU CDS Undergraduate Research Program (CURP)](https://cds.nyu.edu/curp/) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=NYU%20CDS%20Undergraduate%20Research%20Program%20%28CURP%29) | ~Dec | — |
 | [NCAR](https://www2.cisl.ucar.edu/outreach/internships) | All students | ❓ [Update](../../issues/new?template=report-program.yml&name=NCAR) | — | — |
 
 ## 🤝 Mentorship
@@ -314,4 +312,4 @@ The list started from [LuisaE/opportunities](https://github.com/LuisaE/opportuni
 
 ---
 
-<sub>126 programs · updated December 2026. This board updates itself daily. The repo also runs AFG's Discord bots: [jobs bot setup](DEPLOY.md) · [news bot](news-bot/README.md) · [opportunities bot](opportunities/BOT.md).</sub>
+<sub>126 programs · updated January 2027. This board updates itself daily. The repo also runs AFG's Discord bots: [jobs bot setup](DEPLOY.md) · [news bot](news-bot/README.md) · [opportunities bot](opportunities/BOT.md).</sub>
