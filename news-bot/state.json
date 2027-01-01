@@ -26,51 +26,14 @@
     "https://www.youtube.com/watch?v=k6k-l4MAPCg": "2026-12-28T18:59:33.320714+00:00"
   },
   "drafts": {
-    "1584589648288677951": {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "blurb": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch",
-      "tag": "Tools",
-      "created": "2026-12-21T15:13:32.241202+00:00",
-      "carried": true
-    },
-    "1584589653787279464": {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "blurb": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our…",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge",
-      "tag": null,
-      "created": "2026-12-21T15:13:33.575596+00:00",
-      "carried": true
-    },
-    "1584589669306343607": {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "blurb": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "Ars Technica",
-      "tag": "Startups & Funding",
-      "created": "2026-12-21T15:13:37.301727+00:00",
-      "carried": true
-    },
-    "1584589674071064670": {
-      "title": "GPT-Live 1.2 is here",
-      "blurb": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time.",
-      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-      "source": "OpenAI",
-      "tag": "Models & Releases",
-      "kind": "video",
-      "category": "Official labs",
-      "created": "2026-12-21T15:13:38.431251+00:00",
-      "carried": true
-    },
     "1587183214861226209": {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "blurb": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "TechCrunch",
       "tag": null,
-      "created": "2026-12-28T18:59:26.726344+00:00"
+      "created": "2026-12-28T18:59:26.726344+00:00",
+      "carried": true
     },
     "1587183220095721667": {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -78,7 +41,8 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "source": "The Verge",
       "tag": "Policy & Safety",
-      "created": "2026-12-28T18:59:28.041502+00:00"
+      "created": "2026-12-28T18:59:28.041502+00:00",
+      "carried": true
     },
     "1587183223996293277": {
       "title": "AI is giving people an extreme case of future shock",
@@ -86,7 +50,8 @@
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
       "tag": "Models & Releases",
-      "created": "2026-12-28T18:59:28.994685+00:00"
+      "created": "2026-12-28T18:59:28.994685+00:00",
+      "carried": true
     },
     "1587183229792681985": {
       "title": "2026 was the year that AI changed security forever",
@@ -94,7 +59,8 @@
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "source": "Ars Technica",
       "tag": "Policy & Safety",
-      "created": "2026-12-28T18:59:30.327166+00:00"
+      "created": "2026-12-28T18:59:30.327166+00:00",
+      "carried": true
     },
     "1587183234091978986": {
       "title": "Animating worlds",
@@ -102,7 +68,8 @@
       "url": "https://openai.com/index/animating-worlds",
       "source": "OpenAI",
       "tag": null,
-      "created": "2026-12-28T18:59:31.352596+00:00"
+      "created": "2026-12-28T18:59:31.352596+00:00",
+      "carried": true
     },
     "1587183238215114835": {
       "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
@@ -112,7 +79,8 @@
       "tag": null,
       "kind": "video",
       "category": "Paper breakdowns",
-      "created": "2026-12-28T18:59:32.436092+00:00"
+      "created": "2026-12-28T18:59:32.436092+00:00",
+      "carried": true
     },
     "1587183241817751634": {
       "title": "Introducing OpenAI Voyager",
@@ -122,12 +90,13 @@
       "tag": "Research",
       "kind": "video",
       "category": "Official labs",
-      "created": "2026-12-28T18:59:33.320714+00:00"
+      "created": "2026-12-28T18:59:33.320714+00:00",
+      "carried": true
     }
   },
   "last_message_id": 1587183241817751634,
   "drafted_week": "2026-W53",
-  "roundup_week": "2026-W52",
+  "roundup_week": "2026-W53",
   "history": [
     {
       "week": "2026-W45",
@@ -536,6 +505,38 @@
       "source": "3Blue1Brown",
       "tag": null,
       "decision": "approved"
+    },
+    {
+      "week": "2026-W53",
+      "kind": "article",
+      "category": null,
+      "source": "TechCrunch",
+      "tag": "Tools",
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W53",
+      "kind": "article",
+      "category": null,
+      "source": "The Verge",
+      "tag": null,
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W53",
+      "kind": "article",
+      "category": null,
+      "source": "Ars Technica",
+      "tag": "Startups & Funding",
+      "decision": "ignored"
+    },
+    {
+      "week": "2026-W53",
+      "kind": "video",
+      "category": "Official labs",
+      "source": "OpenAI",
+      "tag": "Models & Releases",
+      "decision": "ignored"
     }
   ]
 }
